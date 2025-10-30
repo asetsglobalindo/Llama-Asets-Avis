@@ -1,0 +1,678 @@
+/* AI Response Styling */
+.ai-structured-response {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 100%;
+}
+
+.ai-main-message {
+    margin-bottom: 1.5rem;
+}
+
+.ai-message-content {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+.ai-message-content p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.ai-message-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Headings */
+.ai-message-content h2 {
+    color: #2c3e50;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 1.5rem 0 1rem 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #3498db;
+}
+
+.ai-message-content h3 {
+    color: #34495e;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 1.25rem 0 0.75rem 0;
+    padding-left: 0.5rem;
+    border-left: 4px solid #3498db;
+}
+
+.ai-message-content h4 {
+    color: #34495e;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 1rem 0 0.5rem 0;
+}
+
+/* Lists */
+.ai-message-content ol,
+.ai-message-content ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+}
+
+.ai-message-content li {
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.ai-message-content li p {
+    margin-bottom: 0.5rem;
+}
+
+/* Numbered lists with better spacing */
+.ai-message-content ol {
+    counter-reset: item;
+}
+
+.ai-message-content ol > li {
+    display: block;
+    margin-bottom: 1rem;
+    padding: 0.5rem 0;
+    background: transparent;
+    border-radius: 0;
+    border-left: 4px solid #3498db;
+    border: none;
+    padding-left: 1rem;
+}
+
+.ai-message-content ol > li:before {
+    content: counter(item) ". ";
+    counter-increment: item;
+    font-weight: 700;
+    color: #3498db;
+    font-size: 1.1rem;
+}
+
+/* Unordered lists */
+.ai-message-content ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+}
+
+.ai-message-content ul > li {
+    margin-bottom: 0.75rem;
+    padding: 0.25rem 0;
+    background: transparent;
+    border-radius: 0;
+    border-left: 3px solid #3498db;
+    border: none;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.ai-message-content ul > li:before {
+    content: "• ";
+    color: #3498db;
+    font-weight: bold;
+    margin-right: 0.5rem;
+    position: absolute;
+    left: -1.5rem;
+}
+
+/* Nested lists (sub-points) */
+.ai-message-content ul ul {
+    margin: 0.5rem 0 0 1rem;
+    padding-left: 1rem;
+}
+
+.ai-message-content ul ul > li {
+    background: transparent;
+    border-left: 3px solid #74b9ff;
+    border: none;
+    font-size: 0.95rem;
+    padding: 0.25rem 0;
+    margin-bottom: 0.5rem;
+    padding-left: 0.5rem;
+}
+
+.ai-message-content ul ul > li:before {
+    content: "◦ ";
+    color: #74b9ff;
+    font-weight: bold;
+    margin-right: 0.5rem;
+    position: absolute;
+    left: -1rem;
+}
+
+/* Deep nested lists */
+.ai-message-content ul ul ul > li {
+    background: transparent;
+    border-left: 3px solid #17a2b8;
+    border: none;
+    font-size: 0.9rem;
+    padding: 0.2rem 0;
+    margin-bottom: 0.4rem;
+    padding-left: 0.5rem;
+}
+
+.ai-message-content ul ul ul > li:before {
+    content: "▪ ";
+    color: #17a2b8;
+    font-weight: bold;
+    margin-right: 0.5rem;
+    position: absolute;
+    left: -0.5rem;
+}
+
+.ai-message-content strong {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.ai-message-content em {
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+/* Better spacing between sections */
+.ai-message-content h2 + p,
+.ai-message-content h3 + p {
+    margin-top: 0.5rem;
+}
+
+/* Analysis Section */
+.ai-analysis-section {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin-bottom: 1.5rem;
+    box-shadow: none;
+}
+
+.ai-section-title {
+    color: #2c3e50;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+.ai-analysis-content {
+    display: grid;
+    gap: 1rem;
+}
+
+.ai-analysis-item {
+    background: transparent;
+    border-radius: 0;
+    padding: 0.5rem 0;
+    border-left: 4px solid #3498db;
+    border: none;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+.ai-subtitle {
+    color: #2c3e50;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.ai-description {
+    color: #555;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Recommendations Section */
+.ai-recommendations-summary {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+.ai-summary-content {
+    margin-top: 1rem;
+}
+
+.ai-price-range {
+    background: transparent;
+    border-radius: 0;
+    padding: 0.5rem 0;
+    margin: 1rem 0;
+    border-left: 4px solid #27ae60;
+    padding-left: 1rem;
+}
+
+.ai-top-recommendations {
+    margin-top: 1rem;
+}
+
+.ai-recommendations-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ai-recommendation-item {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0.5rem 0;
+    margin-bottom: 0.75rem;
+    transition: all 0.2s ease;
+    border-left: 3px solid #3498db;
+    padding-left: 1rem;
+}
+
+.ai-recommendation-item:hover {
+    background: transparent;
+    transform: none;
+    box-shadow: none;
+    border-left-color: #2980b9;
+}
+
+.ai-location {
+    font-weight: 600;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.ai-price {
+    color: #27ae60;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .ai-message-content,
+    .ai-analysis-section,
+    .ai-recommendations-summary {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .ai-section-title {
+        font-size: 1.1rem;
+    }
+    
+    .ai-message-content li {
+        font-size: 0.9rem;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .ai-structured-response {
+        color: #e9ecef;
+    }
+    
+    .ai-message-content {
+        background: #2c3e50;
+        border-color: #34495e;
+        color: #e9ecef;
+    }
+    
+    .ai-analysis-section,
+    .ai-recommendations-summary {
+        background: #2c3e50;
+        border-color: #34495e;
+    }
+    
+    .ai-analysis-item,
+    .ai-recommendation-item {
+        background: #34495e;
+        border-color: #4a5f7a;
+    }
+    
+    .ai-subtitle,
+    .ai-location {
+        color: #e9ecef;
+    }
+    
+    .ai-description {
+        color: #bdc3c7;
+    }
+}
+
+/* AI Table Styling */
+.ai-table-container {
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ai-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 0.9rem;
+    min-width: 600px;
+}
+
+.ai-data-table th {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    font-weight: 600;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+}
+
+.ai-data-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: top;
+    line-height: 1.4;
+    border-left: none;
+    border-right: none;
+}
+
+.ai-data-table tr:hover {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease;
+}
+
+.ai-data-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Special styling for price cells */
+.ai-data-table .price-cell {
+    font-weight: 600;
+    color: #27ae60;
+    text-align: right;
+}
+
+/* Special styling for score cells */
+.ai-data-table .score-cell {
+    font-weight: 600;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+/* Table with alternating row colors */
+.ai-data-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.ai-data-table tr:nth-child(even):hover {
+    background-color: #e9ecef;
+}
+
+/* Table responsive design */
+@media (max-width: 768px) {
+    .ai-data-table {
+        font-size: 0.8rem;
+        min-width: 500px;
+    }
+    
+    .ai-data-table th,
+    .ai-data-table td {
+        padding: 8px 12px;
+    }
+}
+
+/* Dark mode table styling */
+@media (prefers-color-scheme: dark) {
+    .ai-data-table {
+        background: #2c3e50;
+        color: #ecf0f1;
+    }
+    
+    .ai-data-table th {
+        background: linear-gradient(135deg, #34495e, #2c3e50);
+        color: #ecf0f1;
+    }
+    
+    .ai-data-table td {
+        border-bottom-color: #34495e;
+    }
+    
+    .ai-data-table tr:hover {
+        background-color: #34495e;
+    }
+    
+    .ai-data-table tr:nth-child(even) {
+        background-color: #34495e;
+    }
+    
+    .ai-data-table tr:nth-child(even):hover {
+        background-color: #3c4f64;
+    }
+    
+    .ai-data-table .price-cell {
+        color: #2ecc71;
+    }
+    
+    .ai-data-table .score-cell {
+        background-color: #34495e;
+    }
+}
+
+/* Type badges for data classification */
+.type-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.type-price {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.type-location {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.type-time {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.type-size {
+    background-color: #e0e7ff;
+    color: #5b21b6;
+}
+
+.type-quality {
+    background-color: #fce7f3;
+    color: #be185d;
+}
+
+.type-general {
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.type-list {
+    background-color: #ecfdf5;
+    color: #065f46;
+}
+
+.type-numbered {
+    background-color: #fef2f2;
+    color: #991b1b;
+}
+
+/* Dark mode type badges */
+@media (prefers-color-scheme: dark) {
+    .type-price {
+        background-color: #14532d;
+        color: #bbf7d0;
+    }
+    
+    .type-location {
+        background-color: #1e3a8a;
+        color: #93c5fd;
+    }
+    
+    .type-time {
+        background-color: #78350f;
+        color: #fde68a;
+    }
+    
+    .type-size {
+        background-color: #4c1d95;
+        color: #c4b5fd;
+    }
+    
+    .type-quality {
+        background-color: #831843;
+        color: #f9a8d4;
+    }
+    
+    .type-general {
+        background-color: #374151;
+        color: #d1d5db;
+    }
+    
+    .type-list {
+        background-color: #064e3b;
+        color: #a7f3d0;
+    }
+    
+    .type-numbered {
+        background-color: #7f1d1d;
+        color: #fecaca;
+    }
+}
+
+/* Legacy table support - keeping for backward compatibility */
+.ai-structured-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-size: 0.9rem;
+}
+
+.ai-structured-content table th {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    font-weight: 600;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.ai-structured-content table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: top;
+    line-height: 1.4;
+}
+
+.ai-structured-content table tr:hover {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease;
+}
+
+.ai-structured-content table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Table responsive design */
+@media (max-width: 768px) {
+    .ai-structured-content table {
+        font-size: 0.8rem;
+    }
+    
+    .ai-structured-content table th,
+    .ai-structured-content table td {
+        padding: 8px 12px;
+    }
+    
+    /* Make tables horizontally scrollable on mobile */
+    .ai-structured-content {
+        overflow-x: auto;
+    }
+}
+
+/* Table with alternating row colors */
+.ai-structured-content table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.ai-structured-content table tr:nth-child(even):hover {
+    background-color: #e9ecef;
+}
+
+/* Special styling for price columns */
+.ai-structured-content table td:contains("IDR"),
+.ai-structured-content table td:contains("Rp") {
+    font-weight: 600;
+    color: #27ae60;
+    text-align: right;
+}
+
+/* Special styling for location columns */
+.ai-structured-content table td:contains("Jakarta"),
+.ai-structured-content table td:contains("Surabaya"),
+.ai-structured-content table td:contains("Bandung") {
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+/* Table caption styling */
+.ai-structured-content table caption {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+/* Dark mode table styling */
+@media (prefers-color-scheme: dark) {
+    .ai-structured-content table {
+        background: #2c3e50;
+        color: #ecf0f1;
+    }
+    
+    .ai-structured-content table th {
+        background: linear-gradient(135deg, #34495e, #2c3e50);
+        color: #ecf0f1;
+    }
+    
+    .ai-structured-content table td {
+        border-bottom-color: #34495e;
+    }
+    
+    .ai-structured-content table tr:hover {
+        background-color: #34495e;
+    }
+    
+    .ai-structured-content table tr:nth-child(even) {
+        background-color: #34495e;
+    }
+    
+    .ai-structured-content table tr:nth-child(even):hover {
+        background-color: #3c4f64;
+    }
+}
