@@ -1,6 +1,6 @@
 ![Asets Logo](asets.png)
 
-# 🌐 AVIS AI – Asets Virtual Intelligence System
+# AVIS AI – Asets Virtual Intelligence System
 ### Empowering Your Business and Beyond
 
 **AVIS AI** adalah platform kecerdasan buatan yang dikembangkan oleh **ASETS**, pemimpin global di bidang **Property Investment Management**.  
@@ -8,7 +8,7 @@ Proyek ini memperkenalkan **platform e-commerce berbasis AI pertama di Indonesia
 
 ---
 
-## 🧠 Tentang AVIS AI
+## Tentang AVIS AI
 **AVIS (Asets Virtual Intelligence System)** adalah sistem kecerdasan bisnis yang mengintegrasikan data properti, pasar, dan aktivitas bisnis dalam satu ekosistem cerdas.
 
 Melalui analitik berbasis AI, AVIS membantu pengguna dalam:
@@ -22,7 +22,7 @@ Dengan pendekatan ini, AVIS AI membantu pemilik properti, investor, dan UMKM mem
 
 ---
 
-## 🏢 Tentang ASETS
+## Tentang ASETS
 **ASETS (Asets Property Investment Management)** adalah organisasi dengan jaringan global di:
 - 🇮🇩 **Indonesia**
 - 🇸🇬 **Singapura**
@@ -38,7 +38,7 @@ Misi utama ASETS adalah menghubungkan jutaan UMKM dengan jaringan aset strategis
 
 ---
 
-## 🚀 Tujuan Proyek
+## Tujuan Proyek
 - Meningkatkan efisiensi pengelolaan properti melalui AI dan data real-time.  
 - Membantu UMKM memilih lokasi dan strategi bisnis terbaik dengan analisis berbasis data.  
 - Menghadirkan transparansi, akurasi, dan kecepatan dalam pengambilan keputusan bisnis.  
@@ -46,20 +46,20 @@ Misi utama ASETS adalah menghubungkan jutaan UMKM dengan jaringan aset strategis
 
 ---
 
-## 💡 Teknologi yang Digunakan
+## Teknologi yang Digunakan
 - **LLaMA 3.1** + **Groq API** – Core AI Model untuk reasoning dan rekomendasi cepat.  
 
 ---
 
-## 🌍 Demo Langsung
+## 🌍 Demo
 🔗 **[Demo AVIS AI](https://demo-avis.asets.id)**  
 🎥 **[Tonton Video YouTube](https://youtu.be/)** _(akan diisi link video presentasi)_
 
 ---
 
-## 📩 Kontak & Kontribusi
+## Kontak & Kontribusi
 Untuk pertanyaan, kolaborasi, atau kontribusi proyek, silakan hubungi kami melalui:
-- 🌐 [Website Resmi ASETS](https://asets.co.id/)
+- 🌐 [Website ASETS](https://asets.co.id/)
 
 ---
 
