@@ -1,4 +1,4 @@
-![Asets Logo](Asets.png)
+![Asets Logo](asets.png)
 
 # 🌐 AVIS AI – Asets Virtual Intelligence System
 ### Empowering Your Business and Beyond
