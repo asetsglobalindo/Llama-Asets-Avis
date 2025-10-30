@@ -38,7 +38,7 @@ Misi utama ASETS adalah menghubungkan jutaan UMKM dengan jaringan aset strategis
 
 ---
 
-## Tujuan
+## Tujuan AVIS
 - Meningkatkan efisiensi pengelolaan properti melalui AI dan data real-time.  
 - Membantu UMKM memilih lokasi dan strategi bisnis terbaik dengan analisis berbasis data.  
 - Menghadirkan transparansi, akurasi, dan kecepatan dalam pengambilan keputusan bisnis.  
