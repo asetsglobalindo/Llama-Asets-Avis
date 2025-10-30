@@ -53,7 +53,7 @@ Misi utama ASETS adalah menghubungkan jutaan UMKM dengan jaringan aset strategis
 
 ## Demo
 **[Demo AVIS AI](https://demo-avis.asets.id)**  
-**[Tonton Video YouTube](https://youtu.be/)** _(akan diisi link video presentasi)_
+**[Tonton Video YouTube](https://www.youtube.com/watch?v=NaRFKzuz2mc)** _(akan diisi link video presentasi)_
 
 ---
 
